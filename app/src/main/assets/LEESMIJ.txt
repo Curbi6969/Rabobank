@@ -1,0 +1,1 @@
+Zet hier je sleutel van Enable Banking neer als: private.pem

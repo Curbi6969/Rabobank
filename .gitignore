@@ -1,0 +1,13 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Je privésleutel van Enable Banking: NOOIT committen
+app/src/main/assets/private.pem
+*.pem
